@@ -1,0 +1,17 @@
+{
+ "say": {"KLIA": "K L I A", "Alamak.": "Ah-lah-mak.", "Tunggu!": "Toong-goo!", "Aiyo.": "Ai-yoh."},
+ "scenes": [
+  {"lines": [["N", "Sunday morning. Bro's flight leaves in forty-five minutes.", 0.3], ["N", "The road to KLIA is jammed.", 0.4], ["B", "Alamak.", 0.4, {"gain": 0.6}]], "tail": 0.6, "min": 6.0},
+  {"lines": [["N", "There's a fun run nearby.", 0.3], ["N", "Runners parked on the road shoulder.", 0.3], ["N", "One runner jogs past.", 0.4]], "tail": 0.8, "min": 6.0},
+  {"lines": [["N", "Every minute, the parking gets worse.", 0.3], ["N", "Two runners. Cars parked on the divider.", 0.4]], "tail": 0.8, "min": 5.2},
+  {"lines": [["N", "Four runners. Cars parked on top of cars.", 0.3]], "tail": 1.2, "min": 4.2},
+  {"lines": [["N", "Eight runners. Someone parks on the overhead sign.", 0.3]], "tail": 1.2, "min": 4.6},
+  {"lines": [["N", "Sixteen. A car on a lamp post.", 0.3], ["N", "They start hurdling Bro's Myvi.", 0.4]], "tail": 1.0, "min": 5.5},
+  {"lines": [["N", "Thirty-two runners. Cars parked on the runway.", 0.3], ["N", "Planes now taxi on the highway.", 0.4]], "tail": 1.2, "min": 6.0},
+  {"lines": [["N", "One million runners.", 0.3], ["N", "Someone parked on the moon.", 0.5]], "tail": 1.0, "min": 4.8},
+  {"lines": [["N", "Ten minutes left. Bro abandons the Myvi.", 0.3], ["N", "A marshal hands him a race bib.", 0.4]], "tail": 0.9, "min": 5.6},
+  {"lines": [["N", "The gate is closed. The plane is already moving.", 0.3], ["B", "Tunggu!", 0.3, {"gain": 0.9, "size": 56}], ["N", "Bro sprints down the runway.", 0.3]], "tail": 1.4, "min": 6.5},
+  {"lines": [["N", "He makes his flight.", 0.4], ["N", "Technically.", 0.6]], "tail": 1.4, "min": 5.0},
+  {"lines": [["N", "The plane lands.", 0.4], ["N", "No parking. It parks on the road shoulder.", 0.5], ["B", "Aiyo.", 0.8, {"gain": 0.6}]], "tail": 2.8, "min": 8.0}
+ ]
+}

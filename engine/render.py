@@ -1,6 +1,7 @@
 """Render ep.html (built by assemble.py) to the final mp4.
 usage: python3 render.py episodes/epNN "output name.mp4"
 Renders 1080x1920 30fps per scene (~10-15 min for 70s on 2 CPUs), joins, muxes episodes/epNN/mix.wav.
+Re-render only some scenes: ONLY=9,10 python3 render.py episodes/epNN out.mp4
 Check frames first with: python3 render.py episodes/epNN --frames 3,12.5,40  (writes episodes/epNN/f_*.png)"""
 import asyncio, subprocess, os, sys
 FPS=30;here=os.path.dirname(os.path.abspath(__file__));ep=os.path.abspath(sys.argv[1]);arg=sys.argv[2]
@@ -19,7 +20,9 @@ async def main():
                     await pg.evaluate(f'window.setTime({float(t)})');await pg.screenshot(path=os.path.join(ep,f'f_{float(t):05.1f}.png'))
                 print('frames done',errs[:3]);await b.close();return
             starts=await pg.evaluate('window.STARTS');total=await pg.evaluate('window.TOTAL');bounds=starts+[total];files=[]
+            only=[int(x) for x in os.environ.get('ONLY','').split(',') if x]
             for si in range(len(starts)):
+                if only and si not in only and os.path.exists(os.path.join(ep,f'scene{si}.mp4')):files.append(os.path.join(ep,f'scene{si}.mp4'));continue
                 n=round((bounds[si+1]-bounds[si])*FPS);tmp=os.path.join(ep,f'scene{si}.tmp.mp4');fin=os.path.join(ep,f'scene{si}.mp4')
                 ff=subprocess.Popen(['ffmpeg','-loglevel','error','-y','-f','image2pipe','-framerate',str(FPS),'-i','-','-vf','format=yuv420p','-c:v','libx264','-crf','18','-preset','veryfast','-pix_fmt','yuv420p',tmp],stdin=subprocess.PIPE)
                 for k in range(n):
