@@ -1,6 +1,7 @@
 """Narration + timing. usage: python3 vo.py episodes/epNN
 script.json: {"scenes":[{"lines":[["N","text",pre_gap_s],["B","Bro line",0.4]],"tail":0.6,"min":4.5}, ...],
               "say": {"written":"spoken respelling"}}
+Optional 4th item per line: {"gain":0.5,"size":52} = loudness 0..1 (default 0.75) and caption font size (px).
 N = narrator (bm_george, dry British documentary). B = Bro (am_puck).
 Writes timing.json (dur per scene, absolute caption lines, local line times LT, total T) and vo.wav.
 Needs /home/claude/tts/kokoro.onnx + voices.bin (see RUNBOOK setup)."""
@@ -17,12 +18,13 @@ def gen(sp,txt):
 lines=[];dur=[];clips=[];LT=[];start=0
 for s in sc['scenes']:
     t=0;lt=[]
-    for sp,txt,pre in s['lines']:
-        t+=pre;c=gen(sp,txt);clips.append(c);d=len(c)/SR
-        lines.append([round(start+t,2),round(start+t+d,2),txt,sp]);lt.append([round(t,2),round(t+d,2)]);t+=d
+    for ln in s['lines']:
+        sp,txt,pre=ln[:3];o=ln[3] if len(ln)>3 else {}
+        t+=pre;c=gen(sp,txt);c=c/np.abs(c).max()*0.9*o.get('gain',0.75);clips.append(c);d=len(c)/SR
+        lines.append([round(start+t,2),round(start+t+d,2),txt,sp]+([o['size']] if 'size' in o else []));lt.append([round(t,2),round(t+d,2)]);t+=d
     D=round(max(s.get('min',4.5),t+s.get('tail',0.6)),2);dur.append(D);LT.append(lt);start+=D
 T=round(start,2);vo=np.zeros(int(T*SR)+SR)
-for (a,b,_,_),c in zip(lines,clips): i=int(a*SR);vo[i:i+len(c)]+=c
-vo=vo[:int(T*SR)];vo=vo/np.abs(vo).max()*0.9;sf.write(os.path.join(ep,'vo.wav'),vo,SR)
+for ln_,c in zip(lines,clips): i=int(ln_[0]*SR);vo[i:i+len(c)]+=c
+vo=vo[:int(T*SR)];vo=vo/max(1.0,np.abs(vo).max());sf.write(os.path.join(ep,'vo.wav'),vo,SR)
 json.dump({'dur':dur,'lines':lines,'LT':LT,'T':T},open(os.path.join(ep,'timing.json'),'w'))
 print('durations',dur,'total',T)

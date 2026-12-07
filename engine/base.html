@@ -210,7 +210,7 @@ function caption(T){const el=document.getElementById('cap');const c=window.CAPS.
   if(!c){if(el.dataset.k!==''){el.dataset.k='';el.innerHTML='';}return;}
   const w=c[2].split(' ');const span=(c[1]-c[0])*0.94;const i=Math.max(0,Math.min(w.length-1,Math.floor((T-c[0])/span*w.length)));
   const N=3;const ch=Math.floor(i/N);const words=w.slice(ch*N,ch*N+N);const k=c[0]+'|'+ch+'|'+i;
-  if(el.dataset.k!==k){el.dataset.k=k;el.className='ov'+(c[3]==='B'?' bro':'');el.innerHTML=(c[3]==='B'?'<span class="who">BRO:</span>':'')+words.map((x,j)=>`<b class="${ch*N+j===i?'on':''}">${x}</b>`).join(' ');}}
+  if(el.dataset.k!==k){el.dataset.k=k;el.className='ov'+(c[3]==='B'?' bro':'');el.style.fontSize=(c[4]||40)+'px';el.innerHTML=(c[3]==='B'?'<span class="who">BRO:</span>':'')+words.map((x,j)=>`<b class="${ch*N+j===i?'on':''}">${x}</b>`).join(' ');}}
 window.setTime=(T)=>{let i=0;while(i<S.length-1&&T>=starts[i+1])i++;const s=S[i],t=T-starts[i];
   if(i!==cur){S.forEach((x,j)=>x.g.visible=j===i);cur=i;renderer.setClearColor(s.bg);hemi.intensity=s.light[0];sun.intensity=s.light[1];document.getElementById('end').style.display='none';resetFx();}
   s.up(t,s.st);caption(T);hud(i,t);

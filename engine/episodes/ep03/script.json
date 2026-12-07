@@ -1,0 +1,22 @@
+{
+ "say": {
+  "Apa lanjiao!": "Ahh-pah, lun-jow!",
+  "Apa lanjiao.": "Ahh-pah... lun-jow.",
+  "taman": "tah-mahn",
+  "Myvi": "My-vee",
+  "Malacca": "Mah-lacka"
+ },
+ "scenes": [
+  {"lines": [["N", "Ten p.m. Bro taps his access card.", 0.3], ["N", "The gate does not open.", 0.7]], "tail": 0.4, "min": 4.6},
+  {"lines": [["N", "The guard walks over. Slowly.", 0.3], ["B", "Apa lanjiao!", 0.4, {"gain": 0.35, "size": 40}], ["N", "He slides back two metres.", 0.6]], "tail": 0.7, "min": 6.0},
+  {"lines": [["B", "Apa lanjiao!", 0.3, {"gain": 0.45, "size": 46}], ["N", "Twice as loud. He clears the whole taman.", 0.7]], "tail": 1.0, "min": 5.5},
+  {"lines": [["B", "Apa lanjiao!", 0.3, {"gain": 0.55, "size": 52}], ["N", "Four times. He passes the KL skyline.", 0.7], ["N", "Still holding his walkie-talkie.", 0.4]], "tail": 0.8, "min": 6.0},
+  {"lines": [["B", "Apa lanjiao!", 0.3, {"gain": 0.65, "size": 58}], ["N", "Eight times. He skips across the Straits of Malacca.", 0.7], ["N", "A fisherman asks if he is okay.", 0.4]], "tail": 0.8, "min": 6.0},
+  {"lines": [["B", "Apa lanjiao!", 0.3, {"gain": 0.75, "size": 64}], ["N", "Sixteen times. He reaches orbit.", 0.7], ["N", "Satellites move out of the way.", 0.4]], "tail": 0.8, "min": 6.0},
+  {"lines": [["B", "Apa lanjiao!", 0.3, {"gain": 0.85, "size": 70}], ["N", "He lands on the moon.", 0.7], ["N", "Thumbs up. He is fine.", 0.6]], "tail": 0.9, "min": 5.5},
+  {"lines": [["B", "Apa lanjiao!", 0.3, {"gain": 0.95, "size": 76}], ["N", "Mars gets its first security guard.", 0.7]], "tail": 1.0, "min": 5.0},
+  {"lines": [["B", "Apa lanjiao!", 0.3, {"gain": 1.0, "size": 84}], ["N", "The guard leaves the galaxy.", 0.7]], "tail": 0.8, "min": 4.8},
+  {"lines": [["N", "Unfortunately, so does Earth.", 0.6]], "tail": 2.0, "min": 4.8},
+  {"lines": [["N", "Bro and his Myvi now drift through space.", 0.6], ["N", "The gate is still closed.", 0.8], ["B", "Apa lanjiao.", 1.0, {"gain": 0.3, "size": 34}]], "tail": 2.8, "min": 8.0}
+ ]
+}

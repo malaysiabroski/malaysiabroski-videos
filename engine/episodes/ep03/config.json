@@ -1,0 +1,23 @@
+{
+ "title_html": "WHAT IF EVERY TIME YOU SHOUTED<br>AT THE GUARD IT GOT 2X LOUDER?",
+ "end_b": "EP.3 \u00b7 THE GATE THAT WOULDN'T OPEN",
+ "end_c": "FOLLOW FOR EP.4",
+ "ctr": [
+  "GATE: CLOSED",
+  "x1 \u00b7 2 M",
+  "x2 \u00b7 1 KM",
+  "x4 \u00b7 30 KM",
+  "x8 \u00b7 300 KM",
+  "x16 \u00b7 400 KM UP",
+  "x32 \u00b7 384,400 KM",
+  "x64 \u00b7 MARS",
+  "x128 \u00b7 BYE GALAXY",
+  "EARTH: OOPS",
+  "GATE: STILL CLOSED"
+ ],
+ "nav": {},
+ "end_after_line": [
+  10,
+  2
+ ]
+}
