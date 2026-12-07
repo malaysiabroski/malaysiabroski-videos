@@ -1,0 +1,109 @@
+{
+ "music": [
+  [
+   1,
+   9,
+   0.9
+  ],
+  [
+   11,
+   12,
+   0.8
+  ]
+ ],
+ "events": [
+  {
+   "scene": 0,
+   "t": 0,
+   "type": "rain",
+   "d": 5.8
+  },
+  {
+   "scene": 0,
+   "t": 0.5,
+   "type": "thunder"
+  },
+  {
+   "scene": 0,
+   "t": 1.2,
+   "type": "horn"
+  },
+  {
+   "scene": 0,
+   "t": 3.1,
+   "type": "horn"
+  },
+  {
+   "scene": 2,
+   "t": 0,
+   "type": "crowd",
+   "d": 4
+  },
+  {
+   "scene": 3,
+   "t": 1.0,
+   "type": "cheer"
+  },
+  {
+   "scene": 4,
+   "t": 0,
+   "type": "sizzle",
+   "d": 7
+  },
+  {
+   "scene": 5,
+   "t": 0,
+   "type": "engine",
+   "d": 2
+  },
+  {
+   "scene": 6,
+   "t": 0,
+   "type": "kompang",
+   "d": 6
+  },
+  {
+   "scene": 8,
+   "t": 0.1,
+   "type": "fanfare"
+  },
+  {
+   "scene": 8,
+   "t": 0.3,
+   "type": "cheer"
+  },
+  {
+   "scene": 9,
+   "t": 0,
+   "type": "pad",
+   "d": 6.4
+  },
+  {
+   "scene": 10,
+   "t": 0,
+   "type": "pad",
+   "d": 7
+  },
+  {
+   "scene": 10,
+   "t": 0.9,
+   "type": "pok"
+  },
+  {
+   "scene": 11,
+   "t": 3.5,
+   "type": "thunder"
+  },
+  {
+   "scene": 11,
+   "t": 3.9,
+   "type": "rain",
+   "d": 5.5
+  },
+  {
+   "scene": 11,
+   "t": 7.9,
+   "type": "sting"
+  }
+ ]
+}

@@ -1,0 +1,198 @@
+{
+ "say": {
+  "Klang": "Klahng",
+  "Saya cuma nak balik rumah.": "Sah-yah, choo-mah nak bah-lik roo-mah.",
+  "Ambil raket.": "Ahm-bil... rah-ket.",
+  "Myvi": "My-vee",
+  "pasar malam": "pah-sar mah-lahm"
+ },
+ "scenes": [
+  {
+   "lines": [
+    [
+     "N",
+     "Klang floods. The highway stops. Two kilometres of jam.",
+     0.3
+    ],
+    [
+     "N",
+     "Normal.",
+     0.7
+    ]
+   ],
+   "tail": 0.5,
+   "min": 4.5
+  },
+  {
+   "lines": [
+    [
+     "N",
+     "One hour later, the jam doubles.",
+     0.4
+    ],
+    [
+     "N",
+     "Bro takes out his racket. As one does.",
+     0.3
+    ]
+   ],
+   "tail": 0.6,
+   "min": 5.0
+  },
+  {
+   "lines": [
+    [
+     "N",
+     "Eight kilometres. It is now doubles.",
+     0.5
+    ]
+   ],
+   "tail": 1.0,
+   "min": 4.0
+  },
+  {
+   "lines": [
+    [
+     "N",
+     "Sixteen kilometres. Ticket prices have gone up.",
+     0.5
+    ]
+   ],
+   "tail": 1.0,
+   "min": 4.2
+  },
+  {
+   "lines": [
+    [
+     "N",
+     "A pasar malam opens in the emergency lane.",
+     0.4
+    ],
+    [
+     "N",
+     "The satay is doing very well.",
+     0.4
+    ]
+   ],
+   "tail": 0.7,
+   "min": 5.0
+  },
+  {
+   "lines": [
+    [
+     "N",
+     "A national coach is spotted. Bro is selected.",
+     0.6
+    ],
+    [
+     "B",
+     "Saya cuma nak balik rumah.",
+     0.5
+    ]
+   ],
+   "tail": 0.9,
+   "min": 5.5
+  },
+  {
+   "lines": [
+    [
+     "N",
+     "People stop waiting. They start living.",
+     0.4
+    ],
+    [
+     "N",
+     "A wedding is held in lane two.",
+     0.4
+    ]
+   ],
+   "tail": 0.7,
+   "min": 5.0
+  },
+  {
+   "lines": [
+    [
+     "N",
+     "The jam reaches Thailand.",
+     0.5
+    ],
+    [
+     "N",
+     "Nobody has moved.",
+     0.7
+    ]
+   ],
+   "tail": 0.9,
+   "min": 4.5
+  },
+  {
+   "lines": [
+    [
+     "N",
+     "Bro wins Olympic gold.",
+     0.4
+    ],
+    [
+     "N",
+     "The final was played between a Myvi and a lorry.",
+     0.4
+    ]
+   ],
+   "tail": 0.8,
+   "min": 5.0
+  },
+  {
+   "lines": [
+    [
+     "N",
+     "The jam is now longer than the Earth.",
+     0.5
+    ],
+    [
+     "N",
+     "Bro is stuck behind himself.",
+     0.6
+    ]
+   ],
+   "tail": 0.8,
+   "min": 5.5
+  },
+  {
+   "lines": [
+    [
+     "N",
+     "The jam reaches the moon.",
+     0.5
+    ],
+    [
+     "N",
+     "The shuttlecock has not come down in three days.",
+     0.5
+    ]
+   ],
+   "tail": 1.2,
+   "min": 5.5
+  },
+  {
+   "lines": [
+    [
+     "N",
+     "Hour nineteen. The road reopens.",
+     0.6
+    ],
+    [
+     "N",
+     "It starts raining.",
+     1.0
+    ],
+    [
+     "B",
+     "Ambil raket.",
+     0.7
+    ]
+   ],
+   "tail": 2.8,
+   "min": 7.0
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+engine/node_modules/
+engine/ep.html
+engine/episodes/*/scene*.mp4
+engine/episodes/*/video.mp4
+engine/episodes/*/list.txt
+engine/episodes/*/*.wav
+engine/episodes/*/f_*.png
+engine/episodes/*/*.final.mp4
