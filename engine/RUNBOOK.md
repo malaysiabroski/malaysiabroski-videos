@@ -80,3 +80,12 @@ When he replies in this session:
 - edit -> change script/captions/scenes as asked, re-render if needed, update drafts, ask again.
 - skip -> Status "Skip"; delete the three drafts only after he confirms.
 Never use shareNow. Never publish anything he has not approved. Buffer free plan: max 10 scheduled posts per channel.
+
+## Episode formula (from Ep2 and Ep3, Calvin's favourites)
+- Hook: a real Malaysian meme, viral moment or universal pain point, shown in the first 5 seconds.
+- Mechanic: one action repeats and each time doubles ("2x louder", "doubled every hour"). Show it in an on-screen counter (x1, x2, x4 ...).
+- Ladder: personal -> taman -> KL -> Malaysia/sea -> orbit -> moon -> Mars -> galaxy. Each step is a new location shot.
+- Bro causes the chaos and stays deadpan; a short close-up of the trigger before each cut.
+- Ending: the original mundane problem is still there (gate still closed, still stuck in jam), plus one short Bro line.
+- Calvin keeps Manglish catchphrases unbleeped; keep them out of titles and captions.
+- Original characters only: no Ultraman, Marvel, or real/private people; no 3R or politicians.
