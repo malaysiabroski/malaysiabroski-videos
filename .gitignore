@@ -1,4 +1,4 @@
-engine/node_modules/
+engine/node_modules
 engine/ep.html
 engine/episodes/*/scene*.mp4
 engine/episodes/*/video.mp4
