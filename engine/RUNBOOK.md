@@ -94,3 +94,9 @@ Never use shareNow. Never publish anything he has not approved. Buffer free plan
 engine/skills/youtube/ is agricidaniel/claude-youtube (checked 2026-12-10: markdown guides plus optional
 YouTube Data API / yt-dlp helper scripts, nothing else). Read engine/skills/youtube/SKILL.md and use its
 hook, script, seo, thumbnail and metadata sub-skills (sub-skills/*.md) when writing each episode.
+
+## Remotion skills (vendored, official remotion-dev/skills)
+engine/skills/remotion/ — checked 2026-12-10: markdown guides plus one map-path helper script.
+Use remotion-best-practices (umbrella), remotion-elements, remotion-captions, remotion-render for the 2D
+explainer layer (labels, arrows, diagrams, counters, chapter cards) composited over the 3D renders.
+License: free for individuals and companies of up to 3 people, incl. commercial use.
