@@ -100,3 +100,8 @@ engine/skills/remotion/ — checked 2026-12-10: markdown guides plus one map-pat
 Use remotion-best-practices (umbrella), remotion-elements, remotion-captions, remotion-render for the 2D
 explainer layer (labels, arrows, diagrams, counters, chapter cards) composited over the 3D renders.
 License: free for individuals and companies of up to 3 people, incl. commercial use.
+
+## Marketing skills (vendored, MIT, coreyhaines31/marketingskills)
+engine/skills/marketing/copywriting and marketing-psychology — checked 2026-12-10: markdown only.
+Use for video titles, thumbnail text, descriptions, and later brand-deal pitches. The copywriting
+references/ai-tells.md list doubles as a check that scripts don't read as generic AI writing.
