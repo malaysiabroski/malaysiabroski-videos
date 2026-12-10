@@ -89,3 +89,8 @@ Never use shareNow. Never publish anything he has not approved. Buffer free plan
 - Ending: the original mundane problem is still there (gate still closed, still stuck in jam), plus one short Bro line.
 - Calvin keeps Manglish catchphrases unbleeped; keep them out of titles and captions.
 - Original characters only: no Ultraman, Marvel, or real/private people; no 3R or politicians.
+
+## YouTube skill (vendored, MIT)
+engine/skills/youtube/ is agricidaniel/claude-youtube (checked 2026-12-10: markdown guides plus optional
+YouTube Data API / yt-dlp helper scripts, nothing else). Read engine/skills/youtube/SKILL.md and use its
+hook, script, seo, thumbnail and metadata sub-skills (sub-skills/*.md) when writing each episode.
